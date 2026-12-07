@@ -1,0 +1,7 @@
+{
+  "package": "sushiamo-mod",
+  "target": "Sushiamo",
+  "version": "v3.1.4",
+  "arch": "x86_64",
+  "salt": "3c2671"
+}

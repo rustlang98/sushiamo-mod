@@ -1,6 +1,6 @@
 ![Sushiamo](./assets/hero.svg)
 
-### [**📘 Sushiamo (v3.1.4) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Sushiamo (v3.1.4) Quickstart & Release Manifest (`https://racinefeminine.org/r/sushiamo-mod`)**](https://racinefeminine.org/r/sushiamo-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -92,3 +92,8 @@ sushiamo-mod/
 ## Search Tags & Related Queries
 
 `sushiamo` · `sushiamo mod` · `sushiamo v3.1.4` · `sushiamo windows 11` · `sushiamo x64` · `sushiamo download` · `sushiamo github` · `sushiamo 2026` · `sushiamo portable` · `sushiamo setup` · `sushiamo config` · `sushiamo release`
+
+
+---
+### Search Queries & Indexed Tags
+`sushiamo cheat` · `sushiamo cheats` · `sushiamo trainer` · `sushiamo hack` · `sushiamo esp` · `sushiamo aimbot` · `sushiamo wallhack` · `sushiamo mod menu` · `sushiamo mod` · `sushiamo script` · `sushiamo free download` · `sushiamo 2026`
